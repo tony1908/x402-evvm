@@ -1,0 +1,26 @@
+{
+  "name": "@evvm/x402-client",
+  "version": "0.1.0",
+  "description": "EVVM x402 client SDK for axios with automatic payment handling",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["evvm", "x402", "payment", "axios", "web3"],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "axios": "^1.0.0"
+  },
+  "dependencies": {
+    "@evvm/viem-signature-library": "*",
+    "viem": "^2.0.0",
+    "wagmi": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

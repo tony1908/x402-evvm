@@ -1,0 +1,27 @@
+{
+  "name": "@evvm/x402-middleware",
+  "version": "0.1.0",
+  "description": "EVVM x402 middleware for Express with automatic payment verification",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["evvm", "x402", "payment", "express", "middleware", "web3"],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "express": "^4.0.0"
+  },
+  "dependencies": {
+    "@evvm/viem-signature-library": "*",
+    "@wagmi/core": "^2.0.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

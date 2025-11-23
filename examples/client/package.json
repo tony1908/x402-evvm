@@ -1,0 +1,20 @@
+{
+  "name": "evvm-x402-client-example",
+  "version": "1.0.0",
+  "description": "Example usage of @evvm/x402-client",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "@evvm/x402-client": "file:../../packages/x402-client",
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.0.0"
+  }
+}
